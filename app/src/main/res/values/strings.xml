@@ -1,3 +1,27 @@
 <resources>
     <string name="app_name">SOSIntervention</string>
+
+    <!-- MainActivity -->
+    <string name="filtre_disponibles">Afficher uniquement les disponibles</string>
+    <string name="fmt_tarif">%1$s DT/h</string>
+
+    <!-- DetailActivity -->
+    <string name="fmt_rang">Intervenant n°%1$d sur %2$d</string>
+    <string name="disponible">Disponible</string>
+    <string name="indisponible">Indisponible</string>
+    <string name="fmt_tel">Tél : %1$s</string>
+    <string name="fmt_email">Email : %1$s</string>
+    <string name="fmt_gps">GPS : %1$s, %2$s</string>
+    <string name="btn_appeler">Appeler</string>
+    <string name="btn_localiser">Localiser</string>
+    <string name="btn_devis">Demander un devis</string>
+
+    <!-- Messages d'erreur (Toast) -->
+    <string name="err_appel">Aucune application d\'appel installée !</string>
+    <string name="err_carte">Aucune application de cartographie installée !</string>
+    <string name="err_mail">Aucune application de messagerie installée !</string>
+
+    <!-- Email de devis (se termine par la signature) -->
+    <string name="devis_objet">Demande de devis - %1$s</string>
+    <string name="devis_corps">Bonjour %1$s,\n\nJe souhaite demander un devis pour une intervention urgente en %2$s.\n\nCordialement,\nOns Khiari</string>
 </resources>

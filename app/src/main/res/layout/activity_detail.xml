@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
     android:orientation="vertical"
     android:padding="16dp"
     tools:context=".DetailActivity">
@@ -13,9 +13,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="12dp"
-        android:text="Rang"
         android:textSize="18sp"
-        android:textStyle="bold" />
+        android:textStyle="bold"
+        tools:text="Intervenant n°1 sur 12" />
 
     <ImageView
         android:id="@+id/imgDetailIcone"
@@ -23,72 +23,73 @@
         android:layout_height="80dp"
         android:layout_gravity="center_horizontal"
         android:layout_marginBottom="12dp"
+        android:contentDescription="@null"
         android:src="@drawable/ic_plombier" />
 
     <TextView
         android:id="@+id/tvDetailNom"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Nom"
         android:textSize="20sp"
-        android:textStyle="bold" />
+        android:textStyle="bold"
+        tools:text="Nom" />
 
     <TextView
         android:id="@+id/tvDetailSpecialite"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Spécialité" />
+        tools:text="Spécialité" />
 
     <TextView
         android:id="@+id/tvDetailTarif"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Tarif" />
+        tools:text="45 DT/h" />
 
     <TextView
         android:id="@+id/tvDetailDispo"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Disponibilité" />
+        tools:text="Disponible" />
 
     <TextView
         android:id="@+id/tvDetailTel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Téléphone" />
+        tools:text="Tél : 21111222" />
 
     <TextView
         android:id="@+id/tvDetailEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Email" />
+        tools:text="Email : sami@sos.tn" />
 
     <TextView
         android:id="@+id/tvDetailGps"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="20dp"
-        android:text="GPS" />
+        tools:text="GPS : 36.8, 10.1" />
 
     <Button
         android:id="@+id/btnAppeler"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:onClick="AppelerExpert"
-        android:text="Appeler" />
+        android:text="@string/btn_appeler" />
 
     <Button
         android:id="@+id/btnLocaliser"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:onClick="LocaliserExpert"
-        android:text="Localiser" />
+        android:text="@string/btn_localiser" />
 
     <Button
         android:id="@+id/btnDevis"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:onClick="DemanderDevis"
-        android:text="Demander un devis" />
+        android:text="@string/btn_devis" />
 
 </LinearLayout>
